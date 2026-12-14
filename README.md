@@ -2,9 +2,6 @@
 
 An interactive, grid-based factory and resource management simulation built in **C++** using **SplashKit**.
 
-## Gameplay Screenshot
-![Factory Simulation Gameplay](screenshot.png)
-
 ## Key Features
 - **Map & Terrain:** Dynamic 2D grid map backed by vectors with procedural terrain generation.
 - **Custom Data Structures:** Custom templated linked list managing resource processing buffers across simulation ticks.
